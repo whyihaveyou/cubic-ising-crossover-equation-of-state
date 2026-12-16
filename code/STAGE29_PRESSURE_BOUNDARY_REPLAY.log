@@ -1,0 +1,5 @@
+10000 signed-boundary moment comparisons on the two-by-two tile.
+Six even field moments and six even overlap moments through order twelve.
+Exact squared and linear two-point sums: 1226992/117649, 4384/343.
+Three-layer Cauchy-Schwarz constants checked on 4096 spin configurations.
+PASS
