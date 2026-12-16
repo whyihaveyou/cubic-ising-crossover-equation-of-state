@@ -1,5 +1,7 @@
 # Magnetic response of weakly coupled near-critical Ising planes
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25263757.svg)](https://doi.org/10.5281/zenodo.25263757)
 **Manuscript revised 22 November 2026.** Author: Zhongpu Qiu.
 
 ## Main results
