@@ -26,6 +26,10 @@ Theorem 2 identifies the zero-field susceptibility in a sufficient disordered re
 
 The scaling path describes dimensional crossover at decoupled critical planes. The isotropic bulk free energy, the exact three-dimensional critical point and general integrability remain open in this work.
 
+## Note added (16 December 2026)
+
+Independent work of Y. Shmalo (*The cubic Ising pressure: determinants, weakly coupled planes and a certified expansion*, Zenodo, DOI 10.5281/zenodo.25201154, deposited 14 December 2026) proves the 8/7 excess-pressure law for square critical planes with a weak vertical coupling, complementing Theorem 1 of the companion crossover manuscript cited herein.
+
 ## 1. Model and results
 
 Write a site as \(v=(z,j)\in\mathbb Z^2\times\mathbb Z\). In a finite box \(\Lambda\), the weight of a spin configuration is
